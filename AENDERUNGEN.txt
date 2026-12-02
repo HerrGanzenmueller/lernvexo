@@ -1,1 +1,1 @@
-1.1f: Freiwillige Prüfungssimulation für 20 unterstützte Themen. Keine Speicherung oder Belohnung. Fehlende Themen werden angezeigt. Basis 1.1e.
+1.1g: Lehrerbereich: lokale Entwürfe, Themen-Sammelauswahl, Zusammenführung gleicher Einträge, sortierte Proben und Archiv. JSON-Schema unverändert. unterricht.json bewusst nicht enthalten.

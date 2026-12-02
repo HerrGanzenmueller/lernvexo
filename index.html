@@ -996,6 +996,6 @@ let box=E('section',p,'','lv-school-competences');E('h3',box,t('Gerade wichtig f
 for(const a of topics.values()){let row=E('div',box,'','lv-school-topic');let label=window.lvTeachingCatalog?.[a.subject]?.find(x=>x[0]===a.id);E('strong',row,(label?.[window.lernvexoRussian?2:1]||a.id));E('small',row,a.subject);if(a.current)E('span',row,t('Aktuell im Unterricht','Текущая тема'),'lv-school-tag');for(const d of [...a.dates].sort())E('span',row,t('Probenrelevant · ','Для контрольной · ')+d.split('-').reverse().join('.'),'lv-school-tag');}
 let b=E('button',box,t('Passende Lernangebote ansehen','Посмотреть задания'));b.type='button';b.className='secondary';b.onclick=()=>{view('home');let notice=document.getElementById('lv541Notice');if(notice){notice.open=true;notice.scrollIntoView({block:'start'})}};
 };window.addEventListener('lvTeachingPlanReady',()=>window.lvRefreshCompetences?.());window.lvRefreshCompetences?.();
-const footer=document.querySelector('footer');if(footer)E('small',footer,'Lernvexo 1.1f');})();
+const footer=document.querySelector('footer');if(footer)E('small',footer,'Lernvexo 1.1g');})();
 </script>
 </body></html>
