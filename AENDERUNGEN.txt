@@ -1,0 +1,1 @@
+1.1a – Teilupdate: anklickbare Unterrichtsthemen, Proben-Themenübersicht und Empfehlungen im persönlichen Lernweg. Bestehende Speicherlogik unverändert. Kein vollständiger Lehrplanabgleich, keine adaptive Missionsauswahl oder Prüfungssimulation. Lehrerbereich und unterricht.json unverändert auf GitHub belassen. Nur index.html ersetzen.
