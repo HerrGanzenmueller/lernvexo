@@ -1,1 +1,1 @@
-1.1d: 15 zusätzliche Themen in der Bonusmission, 30 zweisprachige Kurzantwortaufgaben. DaZ nur bei Freischaltung. Keine Änderung der Speicherkeys. Andere Missionen und Browserprüfung ausstehend.
+1.1f: Freiwillige Prüfungssimulation für 20 unterstützte Themen. Keine Speicherung oder Belohnung. Fehlende Themen werden angezeigt. Basis 1.1e.
