@@ -1,1 +1,1 @@
-1.1c: Adaptive Auswahl in der vorhandenen Bonus-Abenteuermission (Prozentwert, Prozentsatz, Grundwert, Simple Present/Past). Auswahl beim ersten Start; gewichtete Stichprobe, Ausweichpool. Ergebnisse je Thema im Lernprofil. Andere Missionsarten und Themen noch nicht integriert. Kein Browser-Test.
+1.1d: 15 zusätzliche Themen in der Bonusmission, 30 zweisprachige Kurzantwortaufgaben. DaZ nur bei Freischaltung. Keine Änderung der Speicherkeys. Andere Missionen und Browserprüfung ausstehend.
