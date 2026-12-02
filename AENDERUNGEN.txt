@@ -1,1 +1,1 @@
-1.1b – Kompetenzübersicht: aktuelle Unterrichtsthemen und kommende Proben, auch ohne bisherige Leistung. Keine Änderung der Kompetenzbewertung oder Speicherdaten. Verlinkung zur Unterrichtsübersicht. Versionshinweis. Automatische Missionen und Prüfungssimulation noch offen.
+1.1c: Adaptive Auswahl in der vorhandenen Bonus-Abenteuermission (Prozentwert, Prozentsatz, Grundwert, Simple Present/Past). Auswahl beim ersten Start; gewichtete Stichprobe, Ausweichpool. Ergebnisse je Thema im Lernprofil. Andere Missionsarten und Themen noch nicht integriert. Kein Browser-Test.
