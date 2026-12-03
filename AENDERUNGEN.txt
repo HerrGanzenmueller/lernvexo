@@ -14,3 +14,5 @@
 2.4o3: Lernprofil umbenannt; rote Probenkompetenzen mit direktem Übungszugang, sofern Route vorhanden.
 
 2.4o4: Einheitliche Kompetenzübersicht, Detailauswertung pro Kompetenz, weitere katalogisierte Kompetenzen ohne doppelte Probeninhalte. Alte Datenerfassung bleibt erhalten.
+
+2.4p: Automatischer Lernplan mit Missionsverknüpfung; persönliche Missionen öffnen vorhandene Mathematik- und Englischübungen. Originaler Aufgabenabschluss bleibt erhalten. Bei 100 % einmal je Übungs-ID Wahl zwischen fünf Diamanten und exklusivem Objekt. Tutorial deutsch/russisch angepasst. Syntaxprüfung aller 51 Skripte; Browsertest ausstehend. Missionsauswahl zunächst für Prozentrechnung und ausgewählte Englischkompetenzen; weitere Fächer noch nicht angebunden.
