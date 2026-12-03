@@ -4,3 +4,13 @@
 2.4m: Sechs exklusive Objekte mit je drei wechselnden Aktionen, häufigere Aktionen, maßstabsbegrenzte Effekte; bestehende Rastergrößen unverändert.
 
 2.4n: Mehrere Welten, separate Bauzustände, Umbenennen und Löschen mit Bestätigung; Maßstabsangaben ausgeblendet.
+
+2.4o: unmittelbare Fehlerhinweise, Erstantwort bleibt bewertet, Fehlerkategorien und Kapitelorientierung.
+
+2.4o1: Tutorial mit kurzen Stationserklärungen und optionaler Sprachausgabe; Englisch-Fächerübersicht mit kleinen deutschen Untertiteln ohne Hilfsknöpfe.
+
+2.4o2: Hauptfächer, Probentermine, chronologische Reihenfolge und visuelle Hervorhebung.
+
+2.4o3: Lernprofil umbenannt; rote Probenkompetenzen mit direktem Übungszugang, sofern Route vorhanden.
+
+2.4o4: Einheitliche Kompetenzübersicht, Detailauswertung pro Kompetenz, weitere katalogisierte Kompetenzen ohne doppelte Probeninhalte. Alte Datenerfassung bleibt erhalten.
