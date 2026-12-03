@@ -1,18 +1,1 @@
-2.4k3: Kompetenzanalyse mit gesamter verfügbarer Historie, Missionsschwierigkeit und Hilfen; Übungsproben mit einmaliger 5-Diamanten-Belohnung; Missionsblock entfernt. Browserprüfung offen.
-2.4l: adaptive Missionspriorisierung mit Kompetenzhistorie, Wiederholungsbedarf, wechselnden Fächern, erweitertem Verbpool, sichtbarer Kreativwelt-Belohnung und Fehlerhinweisen.
-
-2.4m: Sechs exklusive Objekte mit je drei wechselnden Aktionen, häufigere Aktionen, maßstabsbegrenzte Effekte; bestehende Rastergrößen unverändert.
-
-2.4n: Mehrere Welten, separate Bauzustände, Umbenennen und Löschen mit Bestätigung; Maßstabsangaben ausgeblendet.
-
-2.4o: unmittelbare Fehlerhinweise, Erstantwort bleibt bewertet, Fehlerkategorien und Kapitelorientierung.
-
-2.4o1: Tutorial mit kurzen Stationserklärungen und optionaler Sprachausgabe; Englisch-Fächerübersicht mit kleinen deutschen Untertiteln ohne Hilfsknöpfe.
-
-2.4o2: Hauptfächer, Probentermine, chronologische Reihenfolge und visuelle Hervorhebung.
-
-2.4o3: Lernprofil umbenannt; rote Probenkompetenzen mit direktem Übungszugang, sofern Route vorhanden.
-
-2.4o4: Einheitliche Kompetenzübersicht, Detailauswertung pro Kompetenz, weitere katalogisierte Kompetenzen ohne doppelte Probeninhalte. Alte Datenerfassung bleibt erhalten.
-
-2.4p: Automatischer Lernplan mit Missionsverknüpfung; persönliche Missionen öffnen vorhandene Mathematik- und Englischübungen. Originaler Aufgabenabschluss bleibt erhalten. Bei 100 % einmal je Übungs-ID Wahl zwischen fünf Diamanten und exklusivem Objekt. Tutorial deutsch/russisch angepasst. Syntaxprüfung aller 51 Skripte; Browsertest ausstehend. Missionsauswahl zunächst für Prozentrechnung und ausgewählte Englischkompetenzen; weitere Fächer noch nicht angebunden.
+2.4p3: Eigenständige adaptive Abenteuermissionen aus 2.4o4 wiederhergestellt. Größere Startkarte. Lernplan automatisch mit Missionslink. Startseite zeigt nur Englisch- und Mathematikprobentermine. GPG bleibt abgeschlossen.
