@@ -2,3 +2,5 @@
 2.4l: adaptive Missionspriorisierung mit Kompetenzhistorie, Wiederholungsbedarf, wechselnden Fächern, erweitertem Verbpool, sichtbarer Kreativwelt-Belohnung und Fehlerhinweisen.
 
 2.4m: Sechs exklusive Objekte mit je drei wechselnden Aktionen, häufigere Aktionen, maßstabsbegrenzte Effekte; bestehende Rastergrößen unverändert.
+
+2.4n: Mehrere Welten, separate Bauzustände, Umbenennen und Löschen mit Bestätigung; Maßstabsangaben ausgeblendet.
