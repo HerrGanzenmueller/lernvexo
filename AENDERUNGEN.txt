@@ -1,2 +1,2 @@
-2.5 – erste Qualitätsrevision
-Missionen: gewichteter längerfristiger Kompetenzstand und Trend in Priorisierung; korrigierte Fehler nicht erneut als offene Fehler priorisieren; niedriger Lernstand bleibt auf leichter Stufe; Rückfall bei fehlenden unterstützten Prüfungsthemen; fachneutrale Kapitelanweisungen bei dynamischer Fächerverteilung. Keine Änderung der Speicherstruktur. Lehrwerksabgleich ausstehend.
+2.5.1 – Didaktische Teilrevision
+Missionen: eindeutige Prozent-Sachaufgaben mit exakten Ergebnissen; zusätzliche Streifendiagramme; russische Aufgabenhinweise. Übungsproben: Simple Present/Past mit Aussage, Verneinung und Frage; zusätzliche Streifendiagramme. LehrplanPLUS R7 als Referenz. Kein vollständiger Lehrwerksabgleich ohne Buchseiten. Browsertest ausstehend.
