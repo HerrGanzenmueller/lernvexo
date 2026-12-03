@@ -1,1 +1,5 @@
-2.3c2: 52 Verben aus Blue Line 3, S. 112–113; dritte Verbform in Lernansicht und separatem Abruftraining. Bestehende Speicherkennungen unverändert.
+Lernvexo 2.4a – Zwischenversion
+Designbasis, Fokusmarkierungen, responsive Anpassungen, Bruchfilter, Prozentformatierung, Lernplan vor Fachkarten, Backup-Validierung.
+Bestehende Speicherkeys unverändert. lehrer.html unverändert.
+JavaScript-Syntaxprüfung: 45 Blöcke, 0 Fehler. Browsernavigation in Testumgebung blockiert; keine vollständige Funktionsprüfung. Unterricht.json und Schriftdateien fehlen bereits in der Ausgangs-ZIP.
+Intelligenter Lernplan und vollständiger visueller Audit noch offen.
