@@ -1,4 +1,1 @@
-2.4c: Probenübersicht, freiwilliger Mehrtagesplan, Wochenendoption, Kompetenzstatus, Simulationsfehler, Selbsteinschätzung. Bestehende Speicher bleiben erhalten. Browserprüfung ausstehend.
-2.4c1: Vierstufige freiwillige Proben-Selbsteinschätzung mit Daumensymbolen, Deutsch/Russisch, bisherige Werte bleiben erhalten.
-
-2.4c2: Farbige SVG-Daumen (rot, gelb, grün); keine Änderung der Speicherdaten.
+2.4i: Gemeinsamer Lernweg, Missionsprioritäten aus Lernplan, Kompetenznachweise, Folgeabenteuer, interaktive Entdeckertour. Browserprüfung offen.
