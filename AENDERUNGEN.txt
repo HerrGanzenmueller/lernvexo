@@ -1,1 +1,2 @@
-2.4p3: Eigenständige adaptive Abenteuermissionen aus 2.4o4 wiederhergestellt. Größere Startkarte. Lernplan automatisch mit Missionslink. Startseite zeigt nur Englisch- und Mathematikprobentermine. GPG bleibt abgeschlossen.
+2.5 – erste Qualitätsrevision
+Missionen: gewichteter längerfristiger Kompetenzstand und Trend in Priorisierung; korrigierte Fehler nicht erneut als offene Fehler priorisieren; niedriger Lernstand bleibt auf leichter Stufe; Rückfall bei fehlenden unterstützten Prüfungsthemen; fachneutrale Kapitelanweisungen bei dynamischer Fächerverteilung. Keine Änderung der Speicherstruktur. Lehrwerksabgleich ausstehend.
