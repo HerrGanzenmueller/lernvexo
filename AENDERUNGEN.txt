@@ -1,2 +1,1 @@
-2.5.1 – Didaktische Teilrevision
-Missionen: eindeutige Prozent-Sachaufgaben mit exakten Ergebnissen; zusätzliche Streifendiagramme; russische Aufgabenhinweise. Übungsproben: Simple Present/Past mit Aussage, Verneinung und Frage; zusätzliche Streifendiagramme. LehrplanPLUS R7 als Referenz. Kein vollständiger Lehrwerksabgleich ohne Buchseiten. Browsertest ausstehend.
+2.5.3: Teilrevision Lehrwerksabgleich. Missionswortschatz Unit 1, selbstständige Possessivpronomen, Bericht-Musteraufgaben, alte eingebettete Missionstipps entfernt. Keine vollständige Prüfung aller Generatoren oder Browserprüfung.
