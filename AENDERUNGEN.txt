@@ -1,5 +1,4 @@
-Lernvexo 2.4a – Zwischenversion
-Designbasis, Fokusmarkierungen, responsive Anpassungen, Bruchfilter, Prozentformatierung, Lernplan vor Fachkarten, Backup-Validierung.
-Bestehende Speicherkeys unverändert. lehrer.html unverändert.
-JavaScript-Syntaxprüfung: 45 Blöcke, 0 Fehler. Browsernavigation in Testumgebung blockiert; keine vollständige Funktionsprüfung. Unterricht.json und Schriftdateien fehlen bereits in der Ausgangs-ZIP.
-Intelligenter Lernplan und vollständiger visueller Audit noch offen.
+2.4c: Probenübersicht, freiwilliger Mehrtagesplan, Wochenendoption, Kompetenzstatus, Simulationsfehler, Selbsteinschätzung. Bestehende Speicher bleiben erhalten. Browserprüfung ausstehend.
+2.4c1: Vierstufige freiwillige Proben-Selbsteinschätzung mit Daumensymbolen, Deutsch/Russisch, bisherige Werte bleiben erhalten.
+
+2.4c2: Farbige SVG-Daumen (rot, gelb, grün); keine Änderung der Speicherdaten.
