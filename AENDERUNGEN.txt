@@ -1,1 +1,4 @@
-2.4i: Gemeinsamer Lernweg, Missionsprioritäten aus Lernplan, Kompetenznachweise, Folgeabenteuer, interaktive Entdeckertour. Browserprüfung offen.
+2.4k3: Kompetenzanalyse mit gesamter verfügbarer Historie, Missionsschwierigkeit und Hilfen; Übungsproben mit einmaliger 5-Diamanten-Belohnung; Missionsblock entfernt. Browserprüfung offen.
+2.4l: adaptive Missionspriorisierung mit Kompetenzhistorie, Wiederholungsbedarf, wechselnden Fächern, erweitertem Verbpool, sichtbarer Kreativwelt-Belohnung und Fehlerhinweisen.
+
+2.4m: Sechs exklusive Objekte mit je drei wechselnden Aktionen, häufigere Aktionen, maßstabsbegrenzte Effekte; bestehende Rastergrößen unverändert.
